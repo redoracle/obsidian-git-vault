@@ -67,7 +67,7 @@
     "debug": "^4.4.3",
     "deep-equal": "^2.2.3",
     "diff": "^9.0.0",
-    "diff2html": "^3.4.56",
+    "diff2html": "^3.4.66",
     "diff3": "^0.0.4",
     "isomorphic-git": "^1.44.18",
     "js-sha256": "^1.1.0",
